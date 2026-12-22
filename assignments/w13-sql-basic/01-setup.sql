@@ -1,3 +1,4 @@
+--Core B
 create table public.hw13_products (
  product_id integer primary key,
  product_code varchar(20) Not null unique,
@@ -11,7 +12,7 @@ create table public.hw13_products (
 );
 select * from public.hw13_products;
 
-
+--Core C
 insert into public.hw13_products(product_id,product_code,product_name,category,unit_price,stock_quantity,note)
 values
 (1,'P001','Áo','Thời trang',100000,5,null),
@@ -23,3 +24,9 @@ values
 (7,'P007','Bình nước','Gia dụng',120000,4,'Giữ nhiệt'),
 (8,'P008','Kẹp giấy','Văn phòng phẩm',10000,0,null);
 select * from  public.hw13_products order by product_id;
+
+
+
+
+
+
